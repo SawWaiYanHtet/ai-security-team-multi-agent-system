@@ -1,0 +1,81 @@
+Dec 12 01:01:00 server sshd[4811]: Accepted password for saw from 192.168.1.10 port 37118 ssh2
+Dec 12 01:05:00 server sshd[7572]: Accepted password for saw from 192.168.1.10 port 21546 ssh2
+Dec 12 02:15:00 server sshd[6155]: Accepted password for saw from 192.168.1.10 port 17934 ssh2
+Dec 12 03:00:03 server sshd[2040]: Failed password for admin from 45.33.12.8 port 29216 ssh2
+Dec 12 03:00:05 server sshd[8668]: Failed password for test from 45.33.12.8 port 38676 ssh2
+Dec 12 03:00:07 server sshd[1188]: Failed password for test from 45.33.12.8 port 48583 ssh2
+Dec 12 03:00:10 server sshd[9797]: Failed password for root from 45.33.12.8 port 53209 ssh2
+Dec 12 03:00:12 server sshd[6573]: Failed password for test from 45.33.12.8 port 11310 ssh2
+Dec 12 03:00:14 server sshd[3591]: Failed password for admin from 45.33.12.8 port 33735 ssh2
+Dec 12 03:00:15 server sshd[5315]: Failed password for test from 45.33.12.8 port 36806 ssh2
+Dec 12 03:00:16 server sshd[2743]: Failed password for test from 45.33.12.8 port 61050 ssh2
+Dec 12 03:00:19 server sshd[9317]: Failed password for admin from 45.33.12.8 port 43909 ssh2
+Dec 12 03:00:20 server sshd[7126]: Failed password for root from 45.33.12.8 port 53971 ssh2
+Dec 12 03:00:21 server sshd[9689]: Failed password for test from 45.33.12.8 port 64194 ssh2
+Dec 12 03:00:22 server sshd[6310]: Failed password for test from 45.33.12.8 port 36021 ssh2
+Dec 12 03:00:23 server sshd[6947]: Failed password for root from 45.33.12.8 port 61587 ssh2
+Dec 12 03:00:25 server sshd[1949]: Failed password for root from 45.33.12.8 port 19785 ssh2
+Dec 12 03:00:28 server sshd[2403]: Failed password for root from 45.33.12.8 port 51966 ssh2
+Dec 12 03:00:30 server sshd[9727]: Failed password for root from 45.33.12.8 port 54189 ssh2
+Dec 12 03:00:31 server sshd[8787]: Failed password for root from 45.33.12.8 port 40031 ssh2
+Dec 12 03:00:32 server sshd[9645]: Failed password for admin from 45.33.12.8 port 61175 ssh2
+Dec 12 03:00:35 server sshd[4470]: Failed password for admin from 45.33.12.8 port 64877 ssh2
+Dec 12 03:00:38 server sshd[4295]: Failed password for test from 45.33.12.8 port 50723 ssh2
+Dec 12 03:09:00 server sshd[6881]: Accepted password for saw from 192.168.1.10 port 59541 ssh2
+Dec 12 03:44:00 server sshd[3621]: Accepted password for saw from 192.168.1.10 port 55909 ssh2
+Dec 12 05:00:01 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=21
+Dec 12 05:00:02 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=22
+Dec 12 05:00:03 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=23
+Dec 12 05:00:04 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=25
+Dec 12 05:00:05 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=80
+Dec 12 05:00:06 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=110
+Dec 12 05:00:07 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=143
+Dec 12 05:00:08 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=443
+Dec 12 05:00:09 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=3306
+Dec 12 05:00:10 server kernel: [UFW BLOCK] IN=eth0 SRC=103.21.44.7 DST=192.168.1.5 PROTO=TCP DPT=8080
+Dec 12 05:18:00 server sshd[6514]: Accepted password for saw from 192.168.1.10 port 10698 ssh2
+Dec 12 05:26:00 server sshd[6574]: Accepted password for saw from 192.168.1.10 port 22210 ssh2
+Dec 12 06:33:00 server sshd[1750]: Accepted password for saw from 192.168.1.10 port 47336 ssh2
+Dec 12 07:29:00 server sshd[3266]: Failed password for saw from 192.168.1.10 port 37392 ssh2
+Dec 12 07:37:00 server sshd[2679]: Accepted password for saw from 192.168.1.10 port 48348 ssh2
+Dec 12 07:46:00 server sshd[2307]: Accepted password for saw from 192.168.1.10 port 60054 ssh2
+Dec 12 07:56:00 server sshd[7227]: Accepted password for saw from 192.168.1.10 port 22217 ssh2
+Dec 12 08:21:00 server sshd[7216]: Accepted password for saw from 192.168.1.10 port 21691 ssh2
+Dec 12 09:00:00 server sudo: saw : TTY=pts/0 ; PWD=/home/saw ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec 12 09:02:00 server sshd[9830]: Accepted password for saw from 192.168.1.10 port 21219 ssh2
+Dec 12 11:04:00 server sshd[1916]: Accepted password for saw from 192.168.1.10 port 19010 ssh2
+Dec 12 11:44:00 server sshd[1711]: Accepted password for saw from 192.168.1.10 port 51823 ssh2
+Dec 12 12:38:00 server sshd[5374]: Accepted password for saw from 192.168.1.10 port 49994 ssh2
+Dec 12 14:00:02 server sshd[7118]: Failed password for admin from 185.220.101.4 port 32711 ssh2
+Dec 12 14:00:05 server sshd[2982]: Failed password for admin from 185.220.101.4 port 20246 ssh2
+Dec 12 14:00:06 server sshd[6539]: Failed password for root from 185.220.101.4 port 5378 ssh2
+Dec 12 14:00:09 server sshd[4770]: Failed password for test from 185.220.101.4 port 42564 ssh2
+Dec 12 14:00:10 server sshd[2163]: Failed password for root from 185.220.101.4 port 50389 ssh2
+Dec 12 14:00:13 server sshd[4750]: Failed password for root from 185.220.101.4 port 8417 ssh2
+Dec 12 14:00:14 server sshd[2160]: Failed password for admin from 185.220.101.4 port 37695 ssh2
+Dec 12 14:00:15 server sshd[8953]: Failed password for admin from 185.220.101.4 port 18040 ssh2
+Dec 12 14:00:18 server sshd[8744]: Failed password for root from 185.220.101.4 port 19925 ssh2
+Dec 12 14:00:20 server sshd[4119]: Failed password for admin from 185.220.101.4 port 10181 ssh2
+Dec 12 14:00:21 server sshd[8062]: Failed password for test from 185.220.101.4 port 27219 ssh2
+Dec 12 14:00:23 server sshd[8651]: Failed password for admin from 185.220.101.4 port 60612 ssh2
+Dec 12 14:00:26 server sshd[2612]: Failed password for root from 185.220.101.4 port 7972 ssh2
+Dec 12 14:00:28 server sshd[6559]: Failed password for test from 185.220.101.4 port 56467 ssh2
+Dec 12 14:00:29 server sshd[4139]: Failed password for root from 185.220.101.4 port 16465 ssh2
+Dec 12 14:00:32 server sshd[3296]: Failed password for admin from 185.220.101.4 port 31648 ssh2
+Dec 12 14:00:33 server sshd[8579]: Failed password for admin from 185.220.101.4 port 20371 ssh2
+Dec 12 14:00:34 server sshd[2604]: Failed password for admin from 185.220.101.4 port 7315 ssh2
+Dec 12 14:00:37 server sshd[1241]: Failed password for test from 185.220.101.4 port 10112 ssh2
+Dec 12 14:00:38 server sshd[7658]: Failed password for root from 185.220.101.4 port 35826 ssh2
+Dec 12 15:19:00 server sshd[1106]: Accepted password for saw from 192.168.1.10 port 53729 ssh2
+Dec 12 15:28:00 server sshd[6977]: Accepted password for saw from 192.168.1.10 port 14659 ssh2
+Dec 12 15:40:00 server sshd[7201]: Accepted password for saw from 192.168.1.10 port 9164 ssh2
+Dec 12 16:50:00 server sshd[1771]: Accepted password for saw from 192.168.1.10 port 60433 ssh2
+Dec 12 18:36:00 server sshd[7912]: Accepted password for saw from 192.168.1.10 port 6082 ssh2
+Dec 12 18:50:00 server sshd[6925]: Accepted password for saw from 192.168.1.10 port 41837 ssh2
+Dec 12 19:57:00 server sshd[7543]: Accepted password for saw from 192.168.1.10 port 27723 ssh2
+Dec 12 20:32:00 server sshd[4257]: Accepted password for saw from 192.168.1.10 port 50925 ssh2
+Dec 12 21:49:00 server sshd[5506]: Accepted password for saw from 192.168.1.10 port 20049 ssh2
+Dec 12 21:50:00 server sshd[4598]: Accepted password for saw from 192.168.1.10 port 48866 ssh2
+Dec 12 22:10:00 server sshd[7873]: Accepted password for saw from 192.168.1.10 port 18446 ssh2
+Dec 12 22:22:00 server sshd[8517]: Accepted password for saw from 192.168.1.10 port 13363 ssh2
+Dec 12 23:19:00 server sshd[3803]: Accepted password for saw from 192.168.1.10 port 39005 ssh2
