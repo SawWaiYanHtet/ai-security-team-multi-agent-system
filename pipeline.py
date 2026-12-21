@@ -7,12 +7,8 @@
    ↓
 [Reporter]        → report   (Markdown စာ)
 """
+from agents.log_reader import read_log
 
-def log_reader(log_path: str) -> list[dict]:
-    return[
-        {"line": 4, "time": "Dec 12 03:00:03", "type": "ssh_login",
-         "status":"Failed","user":"admin","ip":"45.33.12.8"},
-    ]
     
 def threat_analyst(events: list[dict]) -> list[dict]:
     # TODO Week 2: rules + LLM
@@ -27,13 +23,14 @@ def reporter(findings: list[dict]) -> str:
         lines.append(f"- 🚨 {finding['threat']} from {finding['ip']} ({finding['count']} times)")
     return "".join(lines)
 
-def orchestrator(log_path: str)-> str:
+def orchestrator(log_path: str) -> dict:
     state = {"log_path": log_path}
-    state["events"] = log_reader(state["log_path"])
-    state["findings"] = threat_analyst(state["events"])
-    state["report"] = reporter(state["findings"])
+    state["events"], state["unknown_lines"] = read_log(state["log_path"])   # ✨ အစစ်
+    state["findings"] = threat_analyst(state["events"])                    # (Week 2 ထိ အတု)
+    state["report"] = reporter(state["findings"])                          # (Week 3 ထိ အတု)
     return state
 
 if __name__ == "__main__":
     result = orchestrator("data/test.log")
+    print(f"📥 Events: {len(result['events'])}  |  ❓ Unknown: {len(result['unknown_lines'])}")
     print(result["report"])
